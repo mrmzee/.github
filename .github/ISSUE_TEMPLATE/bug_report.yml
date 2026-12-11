@@ -1,0 +1,23 @@
+name: Bug report
+description: Something does not work as described.
+title: "fix: "
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened
+      description: What you did, and what happened instead of what you expected.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1.
+        2.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Device and version
+      placeholder: Android 15, release 1.0.0
